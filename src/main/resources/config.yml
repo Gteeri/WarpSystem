@@ -1,0 +1,10 @@
+gui-title: "&8Warps"
+gui-rows: 6
+cooldown-seconds: 3
+teleport-delay: 3
+cancel-on-move: true
+particles-on-teleport: true
+particle-type: PORTAL
+sound: ENTITY_ENDERMAN_TELEPORT
+language: en
+per-warp-permission: false

@@ -1,0 +1,31 @@
+name: WarpSystem
+version: ${project.version}
+main: dev.gteeri.warpsystem.WarpSystem
+author: Gteeri
+api-version: '1.21'
+description: Warp and teleport system with GUI menu
+
+commands:
+  warp:
+    description: Teleport to a warp
+    usage: /warp <name>
+    aliases: [w]
+  warps:
+    description: Open warps GUI
+    usage: /warps
+  setwarp:
+    description: Create a new warp
+    usage: /setwarp <name>
+    permission: warpsystem.admin
+  delwarp:
+    description: Delete a warp
+    usage: /delwarp <name>
+    permission: warpsystem.admin
+
+permissions:
+  warpsystem.admin:
+    description: Manage warps
+    default: op
+  warpsystem.use:
+    description: Use warps
+    default: true
